@@ -1,0 +1,12 @@
+{
+  "name": "deep-dive-shark-escape",
+  "version": "1.0.0",
+  "private": true,
+  "description": "서버 권위형 실시간 멀티플레이어 심해 생존 게임",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
